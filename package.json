@@ -1,0 +1,12 @@
+{
+  "name": "catswipe",
+  "version": "1.0.0",
+  "description": "Cat Tinder desktop app built with Electron + Cat API",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^40.1.0"
+  }
+}
